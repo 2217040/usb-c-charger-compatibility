@@ -1159,3 +1159,63 @@ iPhone 16 Plus,Apple,phone,Any 100W USB-C PD (PPS),Generic,100,20,full speed,dev
 iPhone 16 Plus,Apple,phone,Anker 715 (Nano II 65W),Anker,65,20,full speed,device,30,99,manufacturer,https://canitcharge.com/iphone-16-plus/anker-715-nano-ii-65w/
 iPhone 16 Plus,Apple,phone,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,20,full speed,device,30,99,manufacturer,https://canitcharge.com/iphone-16-plus/ugreen-nexode-pro-45w-display/
 iPhone 16 Plus,Apple,phone,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,20,full speed,device,30,99,manufacturer,https://canitcharge.com/iphone-16-plus/ugreen-nexode-pro-100w-display/
+iPad (A16),Apple,tablet,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/ipad-a16/apple-5w-usb-a/
+iPad (A16),Apple,tablet,Apple 20W USB-C,Apple,20,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/apple-20w/
+iPad (A16),Apple,tablet,Apple 30W USB-C,Apple,30,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/apple-30w/
+iPad (A16),Apple,tablet,Apple 35W Dual USB-C,Apple,35,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/apple-35w-dual/
+iPad (A16),Apple,tablet,Apple 40W Dynamic (60W Max),Apple,60,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/apple-40w-dynamic/
+iPad (A16),Apple,tablet,Apple 70W USB-C,Apple,70,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/apple-70w/
+iPad (A16),Apple,tablet,Apple 96W USB-C,Apple,96,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/apple-96w/
+iPad (A16),Apple,tablet,Apple 140W USB-C,Apple,140,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/apple-140w/
+iPad (A16),Apple,tablet,Samsung 25W Super Fast,Samsung,25,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/samsung-25w/
+iPad (A16),Apple,tablet,Samsung 45W Super Fast 2.0,Samsung,45,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/samsung-45w/
+iPad (A16),Apple,tablet,Google 30W USB-C,Google,30,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/google-30w/
+iPad (A16),Apple,tablet,Google 45W USB-C,Google,45,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/google-45w/
+iPad (A16),Apple,tablet,Steam Deck 45W,Valve,45,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/steam-deck-45w/
+iPad (A16),Apple,tablet,ASUS ROG 65W,ASUS,65,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/asus-65w/
+iPad (A16),Apple,tablet,Nintendo Switch 2 AC adapter,Nintendo,60,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/nintendo-switch-2-60w/
+iPad (A16),Apple,tablet,Any 65W USB-C PD (PPS),Generic,65,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/usb-c-65w-pps/
+iPad (A16),Apple,tablet,Any 100W USB-C PD (PPS),Generic,100,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/usb-c-100w-pps/
+iPad (A16),Apple,tablet,Anker 715 (Nano II 65W),Anker,65,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/anker-715-nano-ii-65w/
+iPad (A16),Apple,tablet,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/ugreen-nexode-pro-45w-display/
+iPad (A16),Apple,tablet,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,20,full speed,device,51,168,battery,https://canitcharge.com/ipad-a16/ugreen-nexode-pro-100w-display/
+iPad (10th generation),Apple,tablet,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/ipad-10th-gen/apple-5w-usb-a/
+iPad (10th generation),Apple,tablet,Apple 20W USB-C,Apple,20,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/apple-20w/
+iPad (10th generation),Apple,tablet,Apple 30W USB-C,Apple,30,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/apple-30w/
+iPad (10th generation),Apple,tablet,Apple 35W Dual USB-C,Apple,35,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/apple-35w-dual/
+iPad (10th generation),Apple,tablet,Apple 40W Dynamic (60W Max),Apple,60,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/apple-40w-dynamic/
+iPad (10th generation),Apple,tablet,Apple 70W USB-C,Apple,70,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/apple-70w/
+iPad (10th generation),Apple,tablet,Apple 96W USB-C,Apple,96,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/apple-96w/
+iPad (10th generation),Apple,tablet,Apple 140W USB-C,Apple,140,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/apple-140w/
+iPad (10th generation),Apple,tablet,Samsung 25W Super Fast,Samsung,25,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/samsung-25w/
+iPad (10th generation),Apple,tablet,Samsung 45W Super Fast 2.0,Samsung,45,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/samsung-45w/
+iPad (10th generation),Apple,tablet,Google 30W USB-C,Google,30,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/google-30w/
+iPad (10th generation),Apple,tablet,Google 45W USB-C,Google,45,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/google-45w/
+iPad (10th generation),Apple,tablet,Steam Deck 45W,Valve,45,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/steam-deck-45w/
+iPad (10th generation),Apple,tablet,ASUS ROG 65W,ASUS,65,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/asus-65w/
+iPad (10th generation),Apple,tablet,Nintendo Switch 2 AC adapter,Nintendo,60,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/nintendo-switch-2-60w/
+iPad (10th generation),Apple,tablet,Any 65W USB-C PD (PPS),Generic,65,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/usb-c-65w-pps/
+iPad (10th generation),Apple,tablet,Any 100W USB-C PD (PPS),Generic,100,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/usb-c-100w-pps/
+iPad (10th generation),Apple,tablet,Anker 715 (Nano II 65W),Anker,65,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/anker-715-nano-ii-65w/
+iPad (10th generation),Apple,tablet,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/ugreen-nexode-pro-45w-display/
+iPad (10th generation),Apple,tablet,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,20,full speed,device,50,167,battery,https://canitcharge.com/ipad-10th-gen/ugreen-nexode-pro-100w-display/
+iPad mini (A17 Pro),Apple,tablet,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/ipad-mini-a17-pro/apple-5w-usb-a/
+iPad mini (A17 Pro),Apple,tablet,Apple 20W USB-C,Apple,20,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/apple-20w/
+iPad mini (A17 Pro),Apple,tablet,Apple 30W USB-C,Apple,30,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/apple-30w/
+iPad mini (A17 Pro),Apple,tablet,Apple 35W Dual USB-C,Apple,35,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/apple-35w-dual/
+iPad mini (A17 Pro),Apple,tablet,Apple 40W Dynamic (60W Max),Apple,60,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/apple-40w-dynamic/
+iPad mini (A17 Pro),Apple,tablet,Apple 70W USB-C,Apple,70,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/apple-70w/
+iPad mini (A17 Pro),Apple,tablet,Apple 96W USB-C,Apple,96,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/apple-96w/
+iPad mini (A17 Pro),Apple,tablet,Apple 140W USB-C,Apple,140,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/apple-140w/
+iPad mini (A17 Pro),Apple,tablet,Samsung 25W Super Fast,Samsung,25,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/samsung-25w/
+iPad mini (A17 Pro),Apple,tablet,Samsung 45W Super Fast 2.0,Samsung,45,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/samsung-45w/
+iPad mini (A17 Pro),Apple,tablet,Google 30W USB-C,Google,30,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/google-30w/
+iPad mini (A17 Pro),Apple,tablet,Google 45W USB-C,Google,45,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/google-45w/
+iPad mini (A17 Pro),Apple,tablet,Steam Deck 45W,Valve,45,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/steam-deck-45w/
+iPad mini (A17 Pro),Apple,tablet,ASUS ROG 65W,ASUS,65,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/asus-65w/
+iPad mini (A17 Pro),Apple,tablet,Nintendo Switch 2 AC adapter,Nintendo,60,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/nintendo-switch-2-60w/
+iPad mini (A17 Pro),Apple,tablet,Any 65W USB-C PD (PPS),Generic,65,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/usb-c-65w-pps/
+iPad mini (A17 Pro),Apple,tablet,Any 100W USB-C PD (PPS),Generic,100,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/usb-c-100w-pps/
+iPad mini (A17 Pro),Apple,tablet,Anker 715 (Nano II 65W),Anker,65,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/anker-715-nano-ii-65w/
+iPad mini (A17 Pro),Apple,tablet,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/ugreen-nexode-pro-45w-display/
+iPad mini (A17 Pro),Apple,tablet,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/ugreen-nexode-pro-100w-display/
