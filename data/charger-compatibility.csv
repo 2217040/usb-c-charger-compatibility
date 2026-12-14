@@ -1219,3 +1219,63 @@ iPad mini (A17 Pro),Apple,tablet,Any 100W USB-C PD (PPS),Generic,100,20,full spe
 iPad mini (A17 Pro),Apple,tablet,Anker 715 (Nano II 65W),Anker,65,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/anker-715-nano-ii-65w/
 iPad mini (A17 Pro),Apple,tablet,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/ugreen-nexode-pro-45w-display/
 iPad mini (A17 Pro),Apple,tablet,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,20,full speed,device,34,112,battery,https://canitcharge.com/ipad-mini-a17-pro/ugreen-nexode-pro-100w-display/
+MacBook Air 13″ (M3),Apple,laptop,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/macbook-air-13-m3/apple-5w-usb-a/
+MacBook Air 13″ (M3),Apple,laptop,Apple 20W USB-C,Apple,20,20,slow,charger,82,205,manufacturer,https://canitcharge.com/macbook-air-13-m3/apple-20w/
+MacBook Air 13″ (M3),Apple,laptop,Apple 30W USB-C,Apple,30,30,standard,charger,59,158,manufacturer,https://canitcharge.com/macbook-air-13-m3/apple-30w/
+MacBook Air 13″ (M3),Apple,laptop,Apple 35W Dual USB-C,Apple,35,35,standard,charger,52,144,manufacturer,https://canitcharge.com/macbook-air-13-m3/apple-35w-dual/
+MacBook Air 13″ (M3),Apple,laptop,Apple 40W Dynamic (60W Max),Apple,60,60,standard,charger,34,107,manufacturer,https://canitcharge.com/macbook-air-13-m3/apple-40w-dynamic/
+MacBook Air 13″ (M3),Apple,laptop,Apple 70W USB-C,Apple,70,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m3/apple-70w/
+MacBook Air 13″ (M3),Apple,laptop,Apple 96W USB-C,Apple,96,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m3/apple-96w/
+MacBook Air 13″ (M3),Apple,laptop,Apple 140W USB-C,Apple,140,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m3/apple-140w/
+MacBook Air 13″ (M3),Apple,laptop,Samsung 25W Super Fast,Samsung,25,25,slow,charger,68,177,manufacturer,https://canitcharge.com/macbook-air-13-m3/samsung-25w/
+MacBook Air 13″ (M3),Apple,laptop,Samsung 45W Super Fast 2.0,Samsung,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m3/samsung-45w/
+MacBook Air 13″ (M3),Apple,laptop,Google 30W USB-C,Google,30,30,standard,charger,59,158,manufacturer,https://canitcharge.com/macbook-air-13-m3/google-30w/
+MacBook Air 13″ (M3),Apple,laptop,Google 45W USB-C,Google,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m3/google-45w/
+MacBook Air 13″ (M3),Apple,laptop,Steam Deck 45W,Valve,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m3/steam-deck-45w/
+MacBook Air 13″ (M3),Apple,laptop,ASUS ROG 65W,ASUS,65,65,standard,charger,32,103,manufacturer,https://canitcharge.com/macbook-air-13-m3/asus-65w/
+MacBook Air 13″ (M3),Apple,laptop,Nintendo Switch 2 AC adapter,Nintendo,60,60,standard,charger,34,107,manufacturer,https://canitcharge.com/macbook-air-13-m3/nintendo-switch-2-60w/
+MacBook Air 13″ (M3),Apple,laptop,Any 65W USB-C PD (PPS),Generic,65,65,standard,charger,32,103,manufacturer,https://canitcharge.com/macbook-air-13-m3/usb-c-65w-pps/
+MacBook Air 13″ (M3),Apple,laptop,Any 100W USB-C PD (PPS),Generic,100,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m3/usb-c-100w-pps/
+MacBook Air 13″ (M3),Apple,laptop,Anker 715 (Nano II 65W),Anker,65,65,standard,charger,32,103,manufacturer,https://canitcharge.com/macbook-air-13-m3/anker-715-nano-ii-65w/
+MacBook Air 13″ (M3),Apple,laptop,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m3/ugreen-nexode-pro-45w-display/
+MacBook Air 13″ (M3),Apple,laptop,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m3/ugreen-nexode-pro-100w-display/
+MacBook Air 13″ (M2),Apple,laptop,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/macbook-air-13-m2/apple-5w-usb-a/
+MacBook Air 13″ (M2),Apple,laptop,Apple 20W USB-C,Apple,20,20,slow,charger,82,205,manufacturer,https://canitcharge.com/macbook-air-13-m2/apple-20w/
+MacBook Air 13″ (M2),Apple,laptop,Apple 30W USB-C,Apple,30,30,standard,charger,59,158,manufacturer,https://canitcharge.com/macbook-air-13-m2/apple-30w/
+MacBook Air 13″ (M2),Apple,laptop,Apple 35W Dual USB-C,Apple,35,35,standard,charger,52,144,manufacturer,https://canitcharge.com/macbook-air-13-m2/apple-35w-dual/
+MacBook Air 13″ (M2),Apple,laptop,Apple 40W Dynamic (60W Max),Apple,60,60,standard,charger,34,107,manufacturer,https://canitcharge.com/macbook-air-13-m2/apple-40w-dynamic/
+MacBook Air 13″ (M2),Apple,laptop,Apple 70W USB-C,Apple,70,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m2/apple-70w/
+MacBook Air 13″ (M2),Apple,laptop,Apple 96W USB-C,Apple,96,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m2/apple-96w/
+MacBook Air 13″ (M2),Apple,laptop,Apple 140W USB-C,Apple,140,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m2/apple-140w/
+MacBook Air 13″ (M2),Apple,laptop,Samsung 25W Super Fast,Samsung,25,25,slow,charger,68,177,manufacturer,https://canitcharge.com/macbook-air-13-m2/samsung-25w/
+MacBook Air 13″ (M2),Apple,laptop,Samsung 45W Super Fast 2.0,Samsung,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m2/samsung-45w/
+MacBook Air 13″ (M2),Apple,laptop,Google 30W USB-C,Google,30,30,standard,charger,59,158,manufacturer,https://canitcharge.com/macbook-air-13-m2/google-30w/
+MacBook Air 13″ (M2),Apple,laptop,Google 45W USB-C,Google,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m2/google-45w/
+MacBook Air 13″ (M2),Apple,laptop,Steam Deck 45W,Valve,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m2/steam-deck-45w/
+MacBook Air 13″ (M2),Apple,laptop,ASUS ROG 65W,ASUS,65,65,standard,charger,32,103,manufacturer,https://canitcharge.com/macbook-air-13-m2/asus-65w/
+MacBook Air 13″ (M2),Apple,laptop,Nintendo Switch 2 AC adapter,Nintendo,60,60,standard,charger,34,107,manufacturer,https://canitcharge.com/macbook-air-13-m2/nintendo-switch-2-60w/
+MacBook Air 13″ (M2),Apple,laptop,Any 65W USB-C PD (PPS),Generic,65,65,standard,charger,32,103,manufacturer,https://canitcharge.com/macbook-air-13-m2/usb-c-65w-pps/
+MacBook Air 13″ (M2),Apple,laptop,Any 100W USB-C PD (PPS),Generic,100,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m2/usb-c-100w-pps/
+MacBook Air 13″ (M2),Apple,laptop,Anker 715 (Nano II 65W),Anker,65,65,standard,charger,32,103,manufacturer,https://canitcharge.com/macbook-air-13-m2/anker-715-nano-ii-65w/
+MacBook Air 13″ (M2),Apple,laptop,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,45,standard,charger,43,124,manufacturer,https://canitcharge.com/macbook-air-13-m2/ugreen-nexode-pro-45w-display/
+MacBook Air 13″ (M2),Apple,laptop,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,70,full speed,device,30,99,manufacturer,https://canitcharge.com/macbook-air-13-m2/ugreen-nexode-pro-100w-display/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/surface-pro-11th-edition/apple-5w-usb-a/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 20W USB-C,Apple,20,20,too weak,charger,83,213,battery,https://canitcharge.com/surface-pro-11th-edition/apple-20w/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 30W USB-C,Apple,30,30,too weak,charger,55,152,battery,https://canitcharge.com/surface-pro-11th-edition/apple-30w/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 35W Dual USB-C,Apple,35,35,too weak,charger,47,135,battery,https://canitcharge.com/surface-pro-11th-edition/apple-35w-dual/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 40W Dynamic (60W Max),Apple,60,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/apple-40w-dynamic/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 70W USB-C,Apple,70,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/apple-70w/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 96W USB-C,Apple,96,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/apple-96w/
+Surface Pro (11th Edition),Microsoft,laptop,Apple 140W USB-C,Apple,140,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/apple-140w/
+Surface Pro (11th Edition),Microsoft,laptop,Samsung 25W Super Fast,Samsung,25,25,too weak,charger,66,176,battery,https://canitcharge.com/surface-pro-11th-edition/samsung-25w/
+Surface Pro (11th Edition),Microsoft,laptop,Samsung 45W Super Fast 2.0,Samsung,45,45,standard,charger,37,112,battery,https://canitcharge.com/surface-pro-11th-edition/samsung-45w/
+Surface Pro (11th Edition),Microsoft,laptop,Google 30W USB-C,Google,30,30,too weak,charger,55,152,battery,https://canitcharge.com/surface-pro-11th-edition/google-30w/
+Surface Pro (11th Edition),Microsoft,laptop,Google 45W USB-C,Google,45,45,standard,charger,37,112,battery,https://canitcharge.com/surface-pro-11th-edition/google-45w/
+Surface Pro (11th Edition),Microsoft,laptop,Steam Deck 45W,Valve,45,45,standard,charger,37,112,battery,https://canitcharge.com/surface-pro-11th-edition/steam-deck-45w/
+Surface Pro (11th Edition),Microsoft,laptop,ASUS ROG 65W,ASUS,65,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/asus-65w/
+Surface Pro (11th Edition),Microsoft,laptop,Nintendo Switch 2 AC adapter,Nintendo,60,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/nintendo-switch-2-60w/
+Surface Pro (11th Edition),Microsoft,laptop,Any 65W USB-C PD (PPS),Generic,65,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/usb-c-65w-pps/
+Surface Pro (11th Edition),Microsoft,laptop,Any 100W USB-C PD (PPS),Generic,100,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/usb-c-100w-pps/
+Surface Pro (11th Edition),Microsoft,laptop,Anker 715 (Nano II 65W),Anker,65,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/anker-715-nano-ii-65w/
+Surface Pro (11th Edition),Microsoft,laptop,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,45,standard,charger,37,112,battery,https://canitcharge.com/surface-pro-11th-edition/ugreen-nexode-pro-45w-display/
+Surface Pro (11th Edition),Microsoft,laptop,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/ugreen-nexode-pro-100w-display/
