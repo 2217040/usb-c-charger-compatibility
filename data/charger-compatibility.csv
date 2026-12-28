@@ -1279,3 +1279,43 @@ Surface Pro (11th Edition),Microsoft,laptop,Any 100W USB-C PD (PPS),Generic,100,
 Surface Pro (11th Edition),Microsoft,laptop,Anker 715 (Nano II 65W),Anker,65,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/anker-715-nano-ii-65w/
 Surface Pro (11th Edition),Microsoft,laptop,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,45,standard,charger,37,112,battery,https://canitcharge.com/surface-pro-11th-edition/ugreen-nexode-pro-45w-display/
 Surface Pro (11th Edition),Microsoft,laptop,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,60,full speed,device,28,91,battery,https://canitcharge.com/surface-pro-11th-edition/ugreen-nexode-pro-100w-display/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/surface-laptop-7-13/apple-5w-usb-a/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 20W USB-C,Apple,20,20,too weak,charger,95,242,battery,https://canitcharge.com/surface-laptop-7-13/apple-20w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 30W USB-C,Apple,30,30,too weak,charger,64,172,battery,https://canitcharge.com/surface-laptop-7-13/apple-30w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 35W Dual USB-C,Apple,35,35,too weak,charger,54,152,battery,https://canitcharge.com/surface-laptop-7-13/apple-35w-dual/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 40W Dynamic (60W Max),Apple,60,60,standard,charger,32,102,battery,https://canitcharge.com/surface-laptop-7-13/apple-40w-dynamic/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 70W USB-C,Apple,70,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/apple-70w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 96W USB-C,Apple,96,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/apple-96w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Apple 140W USB-C,Apple,140,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/apple-140w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Samsung 25W Super Fast,Samsung,25,25,too weak,charger,76,200,battery,https://canitcharge.com/surface-laptop-7-13/samsung-25w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Samsung 45W Super Fast 2.0,Samsung,45,45,standard,charger,42,125,battery,https://canitcharge.com/surface-laptop-7-13/samsung-45w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Google 30W USB-C,Google,30,30,too weak,charger,64,172,battery,https://canitcharge.com/surface-laptop-7-13/google-30w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Google 45W USB-C,Google,45,45,standard,charger,42,125,battery,https://canitcharge.com/surface-laptop-7-13/google-45w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Steam Deck 45W,Valve,45,45,standard,charger,42,125,battery,https://canitcharge.com/surface-laptop-7-13/steam-deck-45w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,ASUS ROG 65W,ASUS,65,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/asus-65w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Nintendo Switch 2 AC adapter,Nintendo,60,60,standard,charger,32,102,battery,https://canitcharge.com/surface-laptop-7-13/nintendo-switch-2-60w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Any 65W USB-C PD (PPS),Generic,65,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/usb-c-65w-pps/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Any 100W USB-C PD (PPS),Generic,100,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/usb-c-100w-pps/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,Anker 715 (Nano II 65W),Anker,65,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/anker-715-nano-ii-65w/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,45,standard,charger,42,125,battery,https://canitcharge.com/surface-laptop-7-13/ugreen-nexode-pro-45w-display/
+Surface Laptop 13.8″ (7th Edition),Microsoft,laptop,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,65,full speed,device,29,97,battery,https://canitcharge.com/surface-laptop-7-13/ugreen-nexode-pro-100w-display/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 5W USB-A,Apple,5,0,won’t charge,protocol,,,,https://canitcharge.com/surface-laptop-7-15/apple-5w-usb-a/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 20W USB-C,Apple,20,20,too weak,charger,116,296,battery,https://canitcharge.com/surface-laptop-7-15/apple-20w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 30W USB-C,Apple,30,30,too weak,charger,78,210,battery,https://canitcharge.com/surface-laptop-7-15/apple-30w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 35W Dual USB-C,Apple,35,35,too weak,charger,67,186,battery,https://canitcharge.com/surface-laptop-7-15/apple-35w-dual/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 40W Dynamic (60W Max),Apple,60,60,standard,charger,39,125,battery,https://canitcharge.com/surface-laptop-7-15/apple-40w-dynamic/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 70W USB-C,Apple,70,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/apple-70w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 96W USB-C,Apple,96,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/apple-96w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Apple 140W USB-C,Apple,140,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/apple-140w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Samsung 25W Super Fast,Samsung,25,25,too weak,charger,93,244,battery,https://canitcharge.com/surface-laptop-7-15/samsung-25w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Samsung 45W Super Fast 2.0,Samsung,45,45,standard,charger,52,153,battery,https://canitcharge.com/surface-laptop-7-15/samsung-45w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Google 30W USB-C,Google,30,30,too weak,charger,78,210,battery,https://canitcharge.com/surface-laptop-7-15/google-30w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Google 45W USB-C,Google,45,45,standard,charger,52,153,battery,https://canitcharge.com/surface-laptop-7-15/google-45w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Steam Deck 45W,Valve,45,45,standard,charger,52,153,battery,https://canitcharge.com/surface-laptop-7-15/steam-deck-45w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,ASUS ROG 65W,ASUS,65,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/asus-65w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Nintendo Switch 2 AC adapter,Nintendo,60,60,standard,charger,39,125,battery,https://canitcharge.com/surface-laptop-7-15/nintendo-switch-2-60w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Any 65W USB-C PD (PPS),Generic,65,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/usb-c-65w-pps/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Any 100W USB-C PD (PPS),Generic,100,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/usb-c-100w-pps/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,Anker 715 (Nano II 65W),Anker,65,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/anker-715-nano-ii-65w/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,UGREEN Nexode Pro 45W (Smart Display),UGREEN,45,45,standard,charger,52,153,battery,https://canitcharge.com/surface-laptop-7-15/ugreen-nexode-pro-45w-display/
+Surface Laptop 15″ (7th Edition),Microsoft,laptop,UGREEN Nexode Pro 100W 4-Port (Smart Display),UGREEN,100,65,full speed,device,36,118,battery,https://canitcharge.com/surface-laptop-7-15/ugreen-nexode-pro-100w-display/
